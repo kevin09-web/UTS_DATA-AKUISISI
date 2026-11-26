@@ -87,22 +87,26 @@ Hasil penggabungan menghasilkan informasi destinasi wisata yang dilengkapi denga
 
 ```
 UTS-DAM-Pariwisata/
-│── Dam_Pariwisata.ipynb
+├── Dam_Pariwisata.ipynb
 ├── README.md
-├── DATA ETHICS CHECKLIST.dock
 │
 └── data/
     ├── raw/
-    │   ├── kaggle/
-    │   ├── api/
-    │   └── scraping/
+    │   ├── tourism_with_id.csv
+    │   ├── cuaca_bandung.json
+    │   ├── cuaca_jakarta.json
+    │   ├── cuaca_semarang.json
+    │   ├── cuaca_surabaya.json
+    │   ├── cuaca_yogyakarta.json
+    │   └── unesco_indonesia_raw.html
     │
     └── processed/
         ├── tourism_cleaned.csv
         ├── data_cuaca_pariwisata.csv
         ├── data_warisan_dunia_indonesia.csv
         ├── data_gabungan_pariwisata_cuaca.csv
-        └── metadata_penggabungan.json
+        ├── metadata_penggabungan.json
+        └── provenance.csv
 ```
 
 ### 9. Tools dan Library
