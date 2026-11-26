@@ -1,0 +1,15 @@
+{
+    "Nama_File": "data_gabungan_pariwisata_cuaca.csv",
+    "Sumber_1": "Kaggle - Indonesia Tourism Destination",
+    "Sumber_2": "Open-Meteo Historical Weather API",
+    "Metode_Penggabungan": "Left Join",
+    "Kunci_Penggabungan": "City = Kota",
+    "Validasi_Merge": "many_to_one",
+    "Jumlah_Baris": 437,
+    "Jumlah_Kolom": 17,
+    "Jumlah_Duplikasi": 0,
+    "Jumlah_Place_Id_Duplikat": 0,
+    "Ukuran_File_Bytes": 395298,
+    "Hash_MD5": "6c16e5df86c1cb108130b928f63e0c6e",
+    "Tanggal_Pembuatan": "2026-11-26 18:07:07"
+}

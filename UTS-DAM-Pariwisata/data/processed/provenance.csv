@@ -1,0 +1,8 @@
+﻿Nama_File,Sumber,URL,Tanggal_Akses,Lisensi,Ukuran_File_Bytes,Hash_MD5,Lokasi_File
+tourism_with_id.csv,Kaggle - Indonesia Tourism Destination,https://www.kaggle.com/datasets/aprabowo/indonesia-tourism-destination,2026-11-26,Periksa label lisensi pada halaman dataset Kaggle,365796,722ca7f02aa2f847c41798c3f6a5d7a5,tourism_with_id.csv
+unesco_indonesia_raw.html,Wikipedia - List of World Heritage Sites in Indonesia,https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Indonesia,2026-11-26,CC BY-SA 4.0 (konten teks Wikipedia; perhatikan atribusi),359974,58cf4cebbce1eeb6a4eea802d72c2e0b,scraping/unesco_indonesia_raw.html
+cuaca_surabaya.json,Open-Meteo API - Surabaya,https://archive-api.open-meteo.com/v1/archive,2026-11-26,CC BY 4.0,1632,4a5473ed7331f5783ec445d88725ce8a,api_openmeteo/cuaca_surabaya.json
+cuaca_yogyakarta.json,Open-Meteo API - Yogyakarta,https://archive-api.open-meteo.com/v1/archive,2026-11-26,CC BY 4.0,1636,a5c51cdff8b229fb89d9287d32416fa3,api_openmeteo/cuaca_yogyakarta.json
+cuaca_bandung.json,Open-Meteo API - Bandung,https://archive-api.open-meteo.com/v1/archive,2026-11-26,CC BY 4.0,1629,153be1e6d7579f8d2fdc676f8b8f887e,api_openmeteo/cuaca_bandung.json
+cuaca_semarang.json,Open-Meteo API - Semarang,https://archive-api.open-meteo.com/v1/archive,2026-11-26,CC BY 4.0,1634,441e31447c6e81dac3997f2a210c72ce,api_openmeteo/cuaca_semarang.json
+cuaca_jakarta.json,Open-Meteo API - Jakarta,https://archive-api.open-meteo.com/v1/archive,2026-11-26,CC BY 4.0,1636,459f6478546d920b164f601191e3d595,api_openmeteo/cuaca_jakarta.json
