@@ -89,7 +89,7 @@ Hasil penggabungan menghasilkan informasi destinasi wisata yang dilengkapi denga
 UTS-DAM-Pariwisata/
 ├── Dam_Pariwisata.ipynb
 ├── README.md
-│
+│── DATA ETHICS CHECKLIST.dock
 └── data/
     ├── raw/
     │   ├── tourism_with_id.csv
